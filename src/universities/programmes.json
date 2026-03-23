@@ -1,0 +1,1678 @@
+{
+  "programmes": [
+    {
+      "card": {
+        "class": "IProgrammeCard",
+        "func": {
+          "getId": 298953,
+          "isPublic": true,
+          "getLevel": "master",
+          "getDegree": "M.Sc.",
+          "getTitle": "Data Analytics",
+          "getProgrammeLink": {
+            "class": "IInternalLink",
+            "func": {
+              "getPortalType": "master",
+              "getUrl": "/studies/298953/data-analytics.html",
+              "getDescription": "Data Analytics",
+              "canShowDescription": true
+            }
+          },
+          "getSummary": "Data ScienceTech Institute's MSc in Data Analytics programme, with its two entries in Autumn and Spring, will enable you to increase your business skills and job opportunities by strengthening decision-making through data analysis.",
+          "getLogo": null,
+          "canShowLogo": false,
+          "getCover": null,
+          "canShowCover": false,
+          "getUniversityLink": {
+            "class": "ILinkForVirtualEntity",
+            "func": {
+              "getUrl": "/universities/15360/data-sciencetech-institute.html",
+              "getDescription": "Data ScienceTech Institute",
+              "canShowDescription": true
+            }
+          },
+          "getUniversityId": 15360,
+          "getUniversityGlobalPositionPercentage": null,
+          "getLocation": {
+            "class": "ILocation",
+            "func": {
+              "getCityId": 22,
+              "getCity": {
+                "class": "IOptionalLink",
+                "func": {
+                  "getUrl": "/cities/22/nice.html",
+                  "canShowUrl": true,
+                  "getDescription": "Nice",
+                  "canShowDescription": true
+                }
+              },
+              "getCountryId": 10,
+              "getCountryIso": "fr",
+              "getCountry": {
+                "class": "IOptionalLink",
+                "func": {
+                  "getUrl": "/countries/10/france.html",
+                  "canShowUrl": true,
+                  "getDescription": "France",
+                  "canShowDescription": true
+                }
+              },
+              "hasAreaId": false,
+              "getAreaId": null,
+              "canShowArea": false,
+              "getArea": null
+            }
+          },
+          "canShowLocation": true,
+          "getTracking": {
+            "class": "ITracking",
+            "func": {
+              "getClickTrackingData": null,
+              "canShowClickTrackingData": false,
+              "getAction": "impr",
+              "getType": "study",
+              "getId": 298953,
+              "getDescription": "Data Analytics",
+              "getLabel": "regular",
+              "getExtra": ""
+            }
+          },
+          "getTuitionFees": [
+            {
+              "class": "ITuitionFee",
+              "func": {
+                "isFree": false,
+                "getTarget": "international",
+                "getAmount": 5500,
+                "getCurrency": "EUR",
+                "getUnit": "year",
+                "getOriginalAmount": 5500,
+                "getOriginalUnit": "year"
+              }
+            },
+            {
+              "class": "ITuitionFee",
+              "func": {
+                "isFree": false,
+                "getTarget": "eea",
+                "getAmount": 9700,
+                "getCurrency": "EUR",
+                "getUnit": "year",
+                "getOriginalAmount": 9700,
+                "getOriginalUnit": "year"
+              }
+            }
+          ],
+          "canShowTuitionFees": true,
+          "getDuration": {
+            "class": "IDuration",
+            "func": {
+              "getAmount": 24,
+              "getPeriod": "months",
+              "getOriginalDuration": 24,
+              "getOriginalPeriod": "months",
+              "getDescription": "\u003Cul\u003E\u003Cli\u003EAccelerated (9 + 6 months)&nbsp;(Blended mode)\u003C/li\u003E\u003Cli\u003ESPOC (15 to 30 months) (Blended mode)\u003C/li\u003E\u003C/ul\u003E",
+              "canShowDescription": true
+            }
+          },
+          "canShowDuration": true,
+          "getPremiumType": "b",
+          "getTimings": [
+            {
+              "class": "ITiming",
+              "func": {
+                "getType": "general",
+                "isStartingAnytime": false,
+                "getStartDate": {
+                  "class": "IStartDate",
+                  "func": {
+                    "isPassed": false,
+                    "getDate": {
+                      "class": "SerializableDateTime",
+                      "parameters": [
+                        "2026-03-01T00:00:00+0000"
+                      ]
+                    },
+                    "isApplyingAnytime": false,
+                    "getDeadlines": null,
+                    "canShowDeadlines": false
+                  }
+                },
+                "canShowStartDate": true,
+                "isApplyingAnytime": false,
+                "getDeadline": null,
+                "canShowDeadline": false
+              }
+            },
+            {
+              "class": "ITiming",
+              "func": {
+                "getType": "international",
+                "isStartingAnytime": false,
+                "getStartDate": {
+                  "class": "IStartDate",
+                  "func": {
+                    "isPassed": false,
+                    "getDate": {
+                      "class": "SerializableDateTime",
+                      "parameters": [
+                        "2026-10-03T00:00:00+0000"
+                      ]
+                    },
+                    "isApplyingAnytime": false,
+                    "getDeadlines": [
+                      {
+                        "class": "IDeadline",
+                        "func": {
+                          "isPassed": false,
+                          "getDate": {
+                            "class": "SerializableDateTime",
+                            "parameters": [
+                              "2026-08-03T00:00:00+0000"
+                            ]
+                          },
+                          "getType": "international"
+                        }
+                      },
+                      {
+                        "class": "IDeadline",
+                        "func": {
+                          "isPassed": false,
+                          "getDate": {
+                            "class": "SerializableDateTime",
+                            "parameters": [
+                              "2026-09-26T00:00:00+0000"
+                            ]
+                          },
+                          "getType": "eea"
+                        }
+                      }
+                    ],
+                    "canShowDeadlines": true
+                  }
+                },
+                "canShowStartDate": true,
+                "isApplyingAnytime": false,
+                "getDeadline": {
+                  "class": "IDeadline",
+                  "func": {
+                    "isPassed": false,
+                    "getDate": {
+                      "class": "SerializableDateTime",
+                      "parameters": [
+                        "2026-08-03T00:00:00+0000"
+                      ]
+                    },
+                    "getType": "international"
+                  }
+                },
+                "canShowDeadline": true
+              }
+            },
+            {
+              "class": "ITiming",
+              "func": {
+                "getType": "eea",
+                "isStartingAnytime": false,
+                "getStartDate": {
+                  "class": "IStartDate",
+                  "func": {
+                    "isPassed": false,
+                    "getDate": {
+                      "class": "SerializableDateTime",
+                      "parameters": [
+                        "2026-10-03T00:00:00+0000"
+                      ]
+                    },
+                    "isApplyingAnytime": false,
+                    "getDeadlines": [
+                      {
+                        "class": "IDeadline",
+                        "func": {
+                          "isPassed": false,
+                          "getDate": {
+                            "class": "SerializableDateTime",
+                            "parameters": [
+                              "2026-08-03T00:00:00+0000"
+                            ]
+                          },
+                          "getType": "international"
+                        }
+                      },
+                      {
+                        "class": "IDeadline",
+                        "func": {
+                          "isPassed": false,
+                          "getDate": {
+                            "class": "SerializableDateTime",
+                            "parameters": [
+                              "2026-09-26T00:00:00+0000"
+                            ]
+                          },
+                          "getType": "eea"
+                        }
+                      }
+                    ],
+                    "canShowDeadlines": true
+                  }
+                },
+                "canShowStartDate": true,
+                "isApplyingAnytime": false,
+                "getDeadline": {
+                  "class": "IDeadline",
+                  "func": {
+                    "isPassed": false,
+                    "getDate": {
+                      "class": "SerializableDateTime",
+                      "parameters": [
+                        "2026-09-26T00:00:00+0000"
+                      ]
+                    },
+                    "getType": "eea"
+                  }
+                },
+                "canShowDeadline": true
+              }
+            }
+          ],
+          "canShowTimings": true,
+          "getReferralLink": null,
+          "canShowReferralLink": false,
+          "isFullyOnline": false,
+          "isOnline": true,
+          "isOnCampus": true,
+          "isBlended": false,
+          "isFullTime": true,
+          "isPartTime": false,
+          "getLocationText": "Nice, France",
+          "getCountryIsoCode": "FR",
+          "getLivingCost": {
+            "class": "ILivingCost",
+            "func": {
+              "getMin": 917,
+              "getMax": 1374,
+              "getCurrency": "EUR"
+            }
+          },
+          "getGPA": null,
+          "getWorkExperienceYears": null,
+          "getEnglishRequirements": {
+            "class": "IEnglishRequirements",
+            "func": {
+              "getIELTS": null,
+              "canShowIELTS": false,
+              "getTOEFLPaper": null,
+              "canShowTOEFLPaper": false,
+              "getTOEFLInternet": null,
+              "canShowTOEFLInternet": false,
+              "getPTE": null,
+              "canShowPTE": false,
+              "getDuolingo": null,
+              "canShowDuolingo": false,
+              "getCambridgeEnglish": null,
+              "canShowCambridgeEnglish": false,
+              "getOte": null,
+              "canShowOte": false
+            }
+          },
+          "getDisciplineIds": [421],
+          "getEcts": 120,
+          "getCampaignType": null,
+          "getLastUpdated": {
+            "class": "SerializableDateTime",
+            "parameters": [
+              "2024-03-06T00:00:00+0000"
+            ]
+          },
+          "getReviewRating": {
+            "class": "IReviewRatingDomain",
+            "func": {
+              "hasEnoughQuantity": true,
+              "getAverage": 8.4444,
+              "getQuantity": 9,
+              "getAverageStarRating": 4.2
+            }
+          }
+        }
+      },
+      "is_premium": false
+    },
+    {
+      "card": {
+        "class": "IProgrammeCard",
+        "func": {
+          "getId": 244792,
+          "isPublic": true,
+          "getLevel": "master",
+          "getDegree": "M.Sc.",
+          "getTitle": "Data Analytics",
+          "getProgrammeLink": {
+            "class": "IInternalLink",
+            "func": {
+              "getPortalType": "master",
+              "getUrl": "/studies/244792/data-analytics.html",
+              "getDescription": "Data Analytics",
+              "canShowDescription": true
+            }
+          },
+          "getSummary": "The Data Analytics at the Technological University of the Shannon will ensure that you will be able to understand the data context, apply appropriate techniques and utilise the most relevant tools to generate insights into such data.",
+          "getLogo": {
+            "class": "ILogo",
+            "func": {
+              "getId": 251028,
+              "getSource": "//storage-prtl-co.imgix.net/endor/organisations/21264/images/1756290804_thumbnail_logo-2.png"
+            }
+          },
+          "canShowLogo": true,
+          "getCover": {
+            "class": "ICover",
+            "func": {
+              "getId": 282648,
+              "getSource": "//storage-prtl-co.imgix.net/endor/studies/485907/covers/1760521824_cover-image.png"
+            }
+          },
+          "canShowCover": true,
+          "getUniversityLink": {
+            "class": "ILinkForVirtualEntity",
+            "func": {
+              "getUrl": "/universities/21264/technological-university-of-the-shannon.html",
+              "getDescription": "Technological University of the Shannon",
+              "canShowDescription": true
+            }
+          },
+          "getUniversityId": 21264,
+          "getUniversityGlobalPositionPercentage": null,
+          "getLocation": {
+            "class": "ILocation",
+            "func": {
+              "getCityId": 146,
+              "getCity": {
+                "class": "IOptionalLink",
+                "func": {
+                  "getUrl": "/cities/146/limerick.html",
+                  "canShowUrl": true,
+                  "getDescription": "Limerick",
+                  "canShowDescription": true
+                }
+              },
+              "getCountryId": 14,
+              "getCountryIso": "ie",
+              "getCountry": {
+                "class": "IOptionalLink",
+                "func": {
+                  "getUrl": "/countries/14/ireland.html",
+                  "canShowUrl": true,
+                  "getDescription": "Ireland",
+                  "canShowDescription": true
+                }
+              },
+              "hasAreaId": false,
+              "getAreaId": null,
+              "canShowArea": false,
+              "getArea": null
+            }
+          },
+          "canShowLocation": true,
+          "getTracking": {
+            "class": "ITracking",
+            "func": {
+              "getClickTrackingData": null,
+              "canShowClickTrackingData": false,
+              "getAction": "impr",
+              "getType": "study",
+              "getId": 244792,
+              "getDescription": "Data Analytics",
+              "getLabel": "premium",
+              "getExtra": ""
+            }
+          },
+          "getTuitionFees": [
+            {
+              "class": "ITuitionFee",
+              "func": {
+                "isFree": false,
+                "getTarget": "international",
+                "getAmount": 18500,
+                "getCurrency": "EUR",
+                "getUnit": "year",
+                "getOriginalAmount": 18500,
+                "getOriginalUnit": "year"
+              }
+            },
+            {
+              "class": "ITuitionFee",
+              "func": {
+                "isFree": false,
+                "getTarget": "eea",
+                "getAmount": 7000,
+                "getCurrency": "EUR",
+                "getUnit": "year",
+                "getOriginalAmount": 7000,
+                "getOriginalUnit": "year"
+              }
+            }
+          ],
+          "canShowTuitionFees": true,
+          "getDuration": {
+            "class": "IDuration",
+            "func": {
+              "getAmount": 12,
+              "getPeriod": "months",
+              "getOriginalDuration": 12,
+              "getOriginalPeriod": "months",
+              "getDescription": null,
+              "canShowDescription": false
+            }
+          },
+          "canShowDuration": true,
+          "getPremiumType": "p",
+          "getTimings": [
+            {
+              "class": "ITiming",
+              "func": {
+                "getType": "eea",
+                "isStartingAnytime": false,
+                "getStartDate": {
+                  "class": "IStartDate",
+                  "func": {
+                    "isPassed": false,
+                    "getDate": {
+                      "class": "SerializableDateTime",
+                      "parameters": [
+                        "2026-09-16T00:00:00+0000"
+                      ]
+                    },
+                    "isApplyingAnytime": false,
+                    "getDeadlines": [
+                      {
+                        "class": "IDeadline",
+                        "func": {
+                          "isPassed": false,
+                          "getDate": {
+                            "class": "SerializableDateTime",
+                            "parameters": [
+                              "2026-05-31T00:00:00+0000"
+                            ]
+                          },
+                          "getType": "eea"
+                        }
+                      },
+                      {
+                        "class": "IDeadline",
+                        "func": {
+                          "isPassed": false,
+                          "getDate": {
+                            "class": "SerializableDateTime",
+                            "parameters": [
+                              "2026-05-31T00:00:00+0000"
+                            ]
+                          },
+                          "getType": "national"
+                        }
+                      }
+                    ],
+                    "canShowDeadlines": true
+                  }
+                },
+                "canShowStartDate": true,
+                "isApplyingAnytime": false,
+                "getDeadline": {
+                  "class": "IDeadline",
+                  "func": {
+                    "isPassed": false,
+                    "getDate": {
+                      "class": "SerializableDateTime",
+                      "parameters": [
+                        "2026-05-31T00:00:00+0000"
+                      ]
+                    },
+                    "getType": "eea"
+                  }
+                },
+                "canShowDeadline": true
+              }
+            },
+            {
+              "class": "ITiming",
+              "func": {
+                "getType": "national",
+                "isStartingAnytime": false,
+                "getStartDate": {
+                  "class": "IStartDate",
+                  "func": {
+                    "isPassed": false,
+                    "getDate": {
+                      "class": "SerializableDateTime",
+                      "parameters": [
+                        "2026-09-16T00:00:00+0000"
+                      ]
+                    },
+                    "isApplyingAnytime": false,
+                    "getDeadlines": [
+                      {
+                        "class": "IDeadline",
+                        "func": {
+                          "isPassed": false,
+                          "getDate": {
+                            "class": "SerializableDateTime",
+                            "parameters": [
+                              "2026-05-31T00:00:00+0000"
+                            ]
+                          },
+                          "getType": "eea"
+                        }
+                      },
+                      {
+                        "class": "IDeadline",
+                        "func": {
+                          "isPassed": false,
+                          "getDate": {
+                            "class": "SerializableDateTime",
+                            "parameters": [
+                              "2026-05-31T00:00:00+0000"
+                            ]
+                          },
+                          "getType": "national"
+                        }
+                      }
+                    ],
+                    "canShowDeadlines": true
+                  }
+                },
+                "canShowStartDate": true,
+                "isApplyingAnytime": false,
+                "getDeadline": {
+                  "class": "IDeadline",
+                  "func": {
+                    "isPassed": false,
+                    "getDate": {
+                      "class": "SerializableDateTime",
+                      "parameters": [
+                        "2026-05-31T00:00:00+0000"
+                      ]
+                    },
+                    "getType": "national"
+                  }
+                },
+                "canShowDeadline": true
+              }
+            }
+          ],
+          "canShowTimings": true,
+          "getReferralLink": {
+            "class": "ITrackedLink",
+            "func": {
+              "getTracking": {
+                "class": "ITracking",
+                "func": {
+                  "getClickTrackingData": {
+                    "class": "IClickTrackingData",
+                    "func": {
+                      "getCategory": "Study",
+                      "getAction": "Premium Click",
+                      "getLabel": "244792"
+                    }
+                  },
+                  "canShowClickTrackingData": true,
+                  "getAction": "clic",
+                  "getType": "link",
+                  "getId": 2097290,
+                  "getDescription": "https://tus.ie/courses/msc-data-analytics-limerick/",
+                  "getLabel": "revenue",
+                  "getExtra": "{\"pt\":\"p\"}"
+                }
+              },
+              "getUrl": "track/click/?target=2097290",
+              "getDescription": "Homepage link",
+              "canShowDescription": true
+            }
+          },
+          "canShowReferralLink": true,
+          "isFullyOnline": false,
+          "isOnline": false,
+          "isOnCampus": true,
+          "isBlended": false,
+          "isFullTime": true,
+          "isPartTime": false,
+          "getLocationText": "Limerick, Ireland",
+          "getCountryIsoCode": "IE",
+          "getLivingCost": {
+            "class": "ILivingCost",
+            "func": {
+              "getMin": 850,
+              "getMax": 1150,
+              "getCurrency": "EUR"
+            }
+          },
+          "getGPA": {
+            "class": "IGPARequirement",
+            "func": {
+              "getScale": "uk_honours",
+              "getScore": "2_1",
+              "isRequired": true
+            }
+          },
+          "getWorkExperienceYears": null,
+          "getEnglishRequirements": {
+            "class": "IEnglishRequirements",
+            "func": {
+              "getIELTS": 6.5,
+              "canShowIELTS": true,
+              "getTOEFLPaper": null,
+              "canShowTOEFLPaper": false,
+              "getTOEFLInternet": 79,
+              "canShowTOEFLInternet": true,
+              "getPTE": 58,
+              "canShowPTE": true,
+              "getDuolingo": 120,
+              "canShowDuolingo": true,
+              "getCambridgeEnglish": null,
+              "canShowCambridgeEnglish": false,
+              "getOte": null,
+              "canShowOte": false
+            }
+          },
+          "getDisciplineIds": [421],
+          "getEcts": 90,
+          "getCampaignType": 1,
+          "getLastUpdated": {
+            "class": "SerializableDateTime",
+            "parameters": [
+              "2025-03-20T00:00:00+0000"
+            ]
+          },
+          "getReviewRating": {
+            "class": "IReviewRatingDomain",
+            "func": {
+              "hasEnoughQuantity": true,
+              "getAverage": 8.4211,
+              "getQuantity": 19,
+              "getAverageStarRating": 4.2
+            }
+          }
+        }
+      },
+      "is_premium": true
+    },
+    {
+      "card": {
+        "class": "IProgrammeCard",
+        "func": {
+          "getId": 352791,
+          "isPublic": true,
+          "getLevel": "master",
+          "getDegree": "M.Sc.",
+          "getTitle": "Data Analytics (Online)",
+          "getProgrammeLink": {
+            "class": "IInternalLink",
+            "func": {
+              "getPortalType": "master",
+              "getUrl": "/studies/352791/data-analytics.html",
+              "getDescription": "Data Analytics (Online)",
+              "canShowDescription": true
+            }
+          },
+          "getSummary": "Take the guesswork out of decision making with the Data Analytics (Online) programme at the Technological University of the Shannon.",
+          "getLogo": null,
+          "canShowLogo": false,
+          "getCover": null,
+          "canShowCover": false,
+          "getUniversityLink": {
+            "class": "ILinkForVirtualEntity",
+            "func": {
+              "getUrl": "/universities/21264/technological-university-of-the-shannon.html",
+              "getDescription": "Technological University of the Shannon",
+              "canShowDescription": true
+            }
+          },
+          "getUniversityId": 21264,
+          "getUniversityGlobalPositionPercentage": null,
+          "getLocation": {
+            "class": "ILocation",
+            "func": {
+              "getCityId": 434,
+              "getCity": {
+                "class": "IOptionalLink",
+                "func": {
+                  "getUrl": "/cities/434/athlone.html",
+                  "canShowUrl": true,
+                  "getDescription": "Athlone",
+                  "canShowDescription": true
+                }
+              },
+              "getCountryId": 14,
+              "getCountryIso": "ie",
+              "getCountry": {
+                "class": "IOptionalLink",
+                "func": {
+                  "getUrl": "/countries/14/ireland.html",
+                  "canShowUrl": true,
+                  "getDescription": "Ireland",
+                  "canShowDescription": true
+                }
+              },
+              "hasAreaId": false,
+              "getAreaId": null,
+              "canShowArea": false,
+              "getArea": null
+            }
+          },
+          "canShowLocation": true,
+          "getTracking": {
+            "class": "ITracking",
+            "func": {
+              "getClickTrackingData": null,
+              "canShowClickTrackingData": false,
+              "getAction": "impr",
+              "getType": "study",
+              "getId": 352791,
+              "getDescription": "Data Analytics (Online)",
+              "getLabel": "regular",
+              "getExtra": ""
+            }
+          },
+          "getTuitionFees": [
+            {
+              "class": "ITuitionFee",
+              "func": {
+                "isFree": false,
+                "getTarget": "eea",
+                "getAmount": 3500,
+                "getCurrency": "EUR",
+                "getUnit": "year",
+                "getOriginalAmount": 3500,
+                "getOriginalUnit": "year"
+              }
+            }
+          ],
+          "canShowTuitionFees": true,
+          "getDuration": {
+            "class": "IPartTimeDuration",
+            "func": {
+              "isFlexible": false,
+              "getIntensity": null,
+              "canShowIntensity": false,
+              "getVariants": null,
+              "canShowVariants": false,
+              "getAmount": 24,
+              "getPeriod": "months",
+              "getOriginalDuration": 24,
+              "getOriginalPeriod": "months",
+              "getDescription": null,
+              "canShowDescription": false
+            }
+          },
+          "canShowDuration": true,
+          "getPremiumType": "b",
+          "getTimings": [
+            {
+              "class": "ITiming",
+              "func": {
+                "getType": "general",
+                "isStartingAnytime": false,
+                "getStartDate": {
+                  "class": "IStartDate",
+                  "func": {
+                    "isPassed": false,
+                    "getDate": {
+                      "class": "SerializableDateTime",
+                      "parameters": [
+                        "2026-09-16T00:00:00+0000"
+                      ]
+                    },
+                    "isApplyingAnytime": false,
+                    "getDeadlines": null,
+                    "canShowDeadlines": false
+                  }
+                },
+                "canShowStartDate": true,
+                "isApplyingAnytime": false,
+                "getDeadline": null,
+                "canShowDeadline": false
+              }
+            }
+          ],
+          "canShowTimings": true,
+          "getReferralLink": null,
+          "canShowReferralLink": false,
+          "isFullyOnline": true,
+          "isOnline": true,
+          "isOnCampus": false,
+          "isBlended": false,
+          "isFullTime": false,
+          "isPartTime": true,
+          "getLocationText": "Online",
+          "getCountryIsoCode": "IE",
+          "getLivingCost": null,
+          "getGPA": {
+            "class": "IGPARequirement",
+            "func": {
+              "getScale": "uk_honours",
+              "getScore": "2_2",
+              "isRequired": true
+            }
+          },
+          "getWorkExperienceYears": null,
+          "getEnglishRequirements": {
+            "class": "IEnglishRequirements",
+            "func": {
+              "getIELTS": 6.5,
+              "canShowIELTS": true,
+              "getTOEFLPaper": null,
+              "canShowTOEFLPaper": false,
+              "getTOEFLInternet": 79,
+              "canShowTOEFLInternet": true,
+              "getPTE": 58,
+              "canShowPTE": true,
+              "getDuolingo": 120,
+              "canShowDuolingo": true,
+              "getCambridgeEnglish": null,
+              "canShowCambridgeEnglish": false,
+              "getOte": null,
+              "canShowOte": false
+            }
+          },
+          "getDisciplineIds": [421],
+          "getEcts": 60,
+          "getCampaignType": null,
+          "getLastUpdated": {
+            "class": "SerializableDateTime",
+            "parameters": [
+              "2024-04-02T00:00:00+0000"
+            ]
+          },
+          "getReviewRating": {
+            "class": "IReviewRatingDomain",
+            "func": {
+              "hasEnoughQuantity": true,
+              "getAverage": 8.4211,
+              "getQuantity": 19,
+              "getAverageStarRating": 4.2
+            }
+          }
+        }
+      },
+      "is_premium": false
+    },
+    {
+      "card": {
+        "class": "IProgrammeCard",
+        "func": {
+          "getId": 271269,
+          "isPublic": true,
+          "getLevel": "master",
+          "getDegree": "M.Sc.",
+          "getTitle": "Statistics with Data Analytics",
+          "getProgrammeLink": {
+            "class": "IInternalLink",
+            "func": {
+              "getPortalType": "master",
+              "getUrl": "/studies/271269/statistics-with-data-analytics.html",
+              "getDescription": "Statistics with Data Analytics",
+              "canShowDescription": true
+            }
+          },
+          "getSummary": "The new Statistics with Data Analytics master degree delivered by Brunel University of London is designed to train the next generation of statisticians with a focus on the field of data analytics. Employers expect skills in both statistics and computing.",
+          "getLogo": {
+            "class": "ILogo",
+            "func": {
+              "getId": 213064,
+              "getSource": "//storage-prtl-co.imgix.net/endor/organisations/9881/images/1733215529_brunel-uol-core-blue.png"
+            }
+          },
+          "canShowLogo": true,
+          "getCover": {
+            "class": "ICover",
+            "func": {
+              "getId": 82665,
+              "getSource": "//storage-prtl-co.imgix.net/endor/organisations/9881/covers/1575447987_coverbrunel.jpg"
+            }
+          },
+          "canShowCover": true,
+          "getUniversityLink": {
+            "class": "ILinkForVirtualEntity",
+            "func": {
+              "getUrl": "/universities/9881/brunel-university-of-london.html",
+              "getDescription": "Brunel University of London",
+              "canShowDescription": true
+            }
+          },
+          "getUniversityId": 9881,
+          "getUniversityGlobalPositionPercentage": "2",
+          "getLocation": {
+            "class": "ILocation",
+            "func": {
+              "getCityId": 61,
+              "getCity": {
+                "class": "IOptionalLink",
+                "func": {
+                  "getUrl": "/cities/61/london.html",
+                  "canShowUrl": true,
+                  "getDescription": "London",
+                  "canShowDescription": true
+                }
+              },
+              "getCountryId": 30,
+              "getCountryIso": "gb",
+              "getCountry": {
+                "class": "IOptionalLink",
+                "func": {
+                  "getUrl": "/countries/30/united-kingdom.html",
+                  "canShowUrl": true,
+                  "getDescription": "United Kingdom",
+                  "canShowDescription": true
+                }
+              },
+              "hasAreaId": true,
+              "getAreaId": 996,
+              "canShowArea": true,
+              "getArea": {
+                "class": "IOptionalLink",
+                "func": {
+                  "getUrl": null,
+                  "canShowUrl": false,
+                  "getDescription": "England",
+                  "canShowDescription": true
+                }
+              }
+            }
+          },
+          "canShowLocation": true,
+          "getTracking": {
+            "class": "ITracking",
+            "func": {
+              "getClickTrackingData": null,
+              "canShowClickTrackingData": false,
+              "getAction": "impr",
+              "getType": "study",
+              "getId": 271269,
+              "getDescription": "Statistics with Data Analytics",
+              "getLabel": "premium",
+              "getExtra": ""
+            }
+          },
+          "getTuitionFees": [
+            {
+              "class": "ITuitionFee",
+              "func": {
+                "isFree": false,
+                "getTarget": "international",
+                "getAmount": 24795,
+                "getCurrency": "GBP",
+                "getUnit": "year",
+                "getOriginalAmount": 24795,
+                "getOriginalUnit": "year"
+              }
+            },
+            {
+              "class": "ITuitionFee",
+              "func": {
+                "isFree": false,
+                "getTarget": "national",
+                "getAmount": 14435,
+                "getCurrency": "GBP",
+                "getUnit": "year",
+                "getOriginalAmount": 14435,
+                "getOriginalUnit": "year"
+              }
+            }
+          ],
+          "canShowTuitionFees": true,
+          "getDuration": {
+            "class": "IDuration",
+            "func": {
+              "getAmount": 12,
+              "getPeriod": "months",
+              "getOriginalDuration": 12,
+              "getOriginalPeriod": "months",
+              "getDescription": null,
+              "canShowDescription": false
+            }
+          },
+          "canShowDuration": true,
+          "getPremiumType": "p",
+          "getTimings": [
+            {
+              "class": "ITiming",
+              "func": {
+                "getType": "general",
+                "isStartingAnytime": false,
+                "getStartDate": {
+                  "class": "IStartDate",
+                  "func": {
+                    "isPassed": false,
+                    "getDate": {
+                      "class": "SerializableDateTime",
+                      "parameters": [
+                        "2026-09-28T00:00:00+0000"
+                      ]
+                    },
+                    "isApplyingAnytime": false,
+                    "getDeadlines": [
+                      {
+                        "class": "IDeadline",
+                        "func": {
+                          "isPassed": false,
+                          "getDate": {
+                            "class": "SerializableDateTime",
+                            "parameters": [
+                              "2026-07-18T00:00:00+0000"
+                            ]
+                          },
+                          "getType": "general"
+                        }
+                      }
+                    ],
+                    "canShowDeadlines": true
+                  }
+                },
+                "canShowStartDate": true,
+                "isApplyingAnytime": false,
+                "getDeadline": {
+                  "class": "IDeadline",
+                  "func": {
+                    "isPassed": false,
+                    "getDate": {
+                      "class": "SerializableDateTime",
+                      "parameters": [
+                        "2026-07-18T00:00:00+0000"
+                      ]
+                    },
+                    "getType": "general"
+                  }
+                },
+                "canShowDeadline": true
+              }
+            }
+          ],
+          "canShowTimings": true,
+          "getReferralLink": {
+            "class": "ITrackedLink",
+            "func": {
+              "getTracking": {
+                "class": "ITracking",
+                "func": {
+                  "getClickTrackingData": {
+                    "class": "IClickTrackingData",
+                    "func": {
+                      "getCategory": "Study",
+                      "getAction": "Premium Click",
+                      "getLabel": "271269"
+                    }
+                  },
+                  "canShowClickTrackingData": true,
+                  "getAction": "clic",
+                  "getType": "link",
+                  "getId": 2125242,
+                  "getDescription": "https://www.brunel.ac.uk/study/postgraduate/statistics-with-data-analytics-msc",
+                  "getLabel": "revenue",
+                  "getExtra": "{\"pt\":\"p\"}"
+                }
+              },
+              "getUrl": "track/click/?target=2125242",
+              "getDescription": null,
+              "canShowDescription": false
+            }
+          },
+          "canShowReferralLink": true,
+          "isFullyOnline": false,
+          "isOnline": false,
+          "isOnCampus": true,
+          "isBlended": false,
+          "isFullTime": true,
+          "isPartTime": true,
+          "getLocationText": "London, England, United Kingdom",
+          "getCountryIsoCode": "GB",
+          "getLivingCost": {
+            "class": "ILivingCost",
+            "func": {
+              "getMin": 1137,
+              "getMax": 2157,
+              "getCurrency": "GBP"
+            }
+          },
+          "getGPA": {
+            "class": "IGPARequirement",
+            "func": {
+              "getScale": "uk_honours",
+              "getScore": "2_2",
+              "isRequired": true
+            }
+          },
+          "getWorkExperienceYears": null,
+          "getEnglishRequirements": {
+            "class": "IEnglishRequirements",
+            "func": {
+              "getIELTS": 6,
+              "canShowIELTS": true,
+              "getTOEFLPaper": null,
+              "canShowTOEFLPaper": false,
+              "getTOEFLInternet": 77,
+              "canShowTOEFLInternet": true,
+              "getPTE": 59,
+              "canShowPTE": true,
+              "getDuolingo": null,
+              "canShowDuolingo": false,
+              "getCambridgeEnglish": null,
+              "canShowCambridgeEnglish": false,
+              "getOte": null,
+              "canShowOte": false
+            }
+          },
+          "getDisciplineIds": [227, 421],
+          "getEcts": null,
+          "getCampaignType": 1,
+          "getLastUpdated": {
+            "class": "SerializableDateTime",
+            "parameters": [
+              "2025-07-11T00:00:00+0000"
+            ]
+          },
+          "getReviewRating": {
+            "class": "IReviewRatingDomain",
+            "func": {
+              "hasEnoughQuantity": true,
+              "getAverage": 7.9114,
+              "getQuantity": 158,
+              "getAverageStarRating": 4
+            }
+          }
+        }
+      },
+      "is_premium": true
+    },
+    {
+      "card": {
+        "class": "IProgrammeCard",
+        "func": {
+          "getId": 421230,
+          "isPublic": true,
+          "getLevel": "master",
+          "getDegree": "Master",
+          "getTitle": "Data Analytics",
+          "getProgrammeLink": {
+            "class": "IInternalLink",
+            "func": {
+              "getPortalType": "master",
+              "getUrl": "/studies/421230/data-analytics.html",
+              "getDescription": "Data Analytics",
+              "canShowDescription": true
+            }
+          },
+          "getSummary": "The Master of Data Analytics program at the University of Wollongong is committed to developing the next generation of computing professionals who possess broad knowledge and a deep understanding of technical, managerial, and ethical aspects of computing practices.",
+          "getLogo": {
+            "class": "ILogo",
+            "func": {
+              "getId": 81483,
+              "getSource": "//storage-prtl-co.imgix.net/mp/5de0e630f439.png"
+            }
+          },
+          "canShowLogo": true,
+          "getCover": {
+            "class": "ICover",
+            "func": {
+              "getId": 212842,
+              "getSource": "//storage-prtl-co.imgix.net/endor/organisations/11945/covers/1732910398_uow-header-banner-study-portals-2.jpg"
+            }
+          },
+          "canShowCover": true,
+          "getUniversityLink": {
+            "class": "ILinkForVirtualEntity",
+            "func": {
+              "getUrl": "/universities/11945/university-of-wollongong.html",
+              "getDescription": "University of Wollongong",
+              "canShowDescription": true
+            }
+          },
+          "getUniversityId": 11945,
+          "getUniversityGlobalPositionPercentage": "1",
+          "getLocation": {
+            "class": "ILocation",
+            "func": {
+              "getCityId": 3151,
+              "getCity": {
+                "class": "IOptionalLink",
+                "func": {
+                  "getUrl": "/cities/3151/wollongong.html",
+                  "canShowUrl": true,
+                  "getDescription": "Wollongong",
+                  "canShowDescription": true
+                }
+              },
+              "getCountryId": 202,
+              "getCountryIso": "au",
+              "getCountry": {
+                "class": "IOptionalLink",
+                "func": {
+                  "getUrl": "/countries/202/australia.html",
+                  "canShowUrl": true,
+                  "getDescription": "Australia",
+                  "canShowDescription": true
+                }
+              },
+              "hasAreaId": true,
+              "getAreaId": 143,
+              "canShowArea": true,
+              "getArea": {
+                "class": "IOptionalLink",
+                "func": {
+                  "getUrl": null,
+                  "canShowUrl": false,
+                  "getDescription": "New South Wales",
+                  "canShowDescription": true
+                }
+              }
+            }
+          },
+          "canShowLocation": true,
+          "getTracking": {
+            "class": "ITracking",
+            "func": {
+              "getClickTrackingData": null,
+              "canShowClickTrackingData": false,
+              "getAction": "impr",
+              "getType": "study",
+              "getId": 421230,
+              "getDescription": "Data Analytics",
+              "getLabel": "premium",
+              "getExtra": ""
+            }
+          },
+          "getTuitionFees": [
+            {
+              "class": "ITuitionFee",
+              "func": {
+                "isFree": false,
+                "getTarget": "international",
+                "getAmount": 43440,
+                "getCurrency": "AUD",
+                "getUnit": "year",
+                "getOriginalAmount": 65160,
+                "getOriginalUnit": "full"
+              }
+            },
+            {
+              "class": "ITuitionFee",
+              "func": {
+                "isFree": false,
+                "getTarget": "national",
+                "getAmount": 35856,
+                "getCurrency": "AUD",
+                "getUnit": "year",
+                "getOriginalAmount": 53784,
+                "getOriginalUnit": "full"
+              }
+            }
+          ],
+          "canShowTuitionFees": true,
+          "getDuration": {
+            "class": "IDuration",
+            "func": {
+              "getAmount": 18,
+              "getPeriod": "months",
+              "getOriginalDuration": 18,
+              "getOriginalPeriod": "months",
+              "getDescription": "\u003Cul\u003E\u003Cli\u003E1.5 Year(s)\u003C/li\u003E\u003C/ul\u003E",
+              "canShowDescription": true
+            }
+          },
+          "canShowDuration": true,
+          "getPremiumType": "p",
+          "getTimings": [
+            {
+              "class": "ITiming",
+              "func": {
+                "getType": "international",
+                "isStartingAnytime": false,
+                "getStartDate": {
+                  "class": "IStartDate",
+                  "func": {
+                    "isPassed": false,
+                    "getDate": {
+                      "class": "SerializableDateTime",
+                      "parameters": [
+                        "2026-03-03T00:00:00+0000"
+                      ]
+                    },
+                    "isApplyingAnytime": false,
+                    "getDeadlines": [
+                      {
+                        "class": "IDeadline",
+                        "func": {
+                          "isPassed": false,
+                          "getDate": {
+                            "class": "SerializableDateTime",
+                            "parameters": [
+                              "2025-12-09T00:00:00+0000"
+                            ]
+                          },
+                          "getType": "international"
+                        }
+                      },
+                      {
+                        "class": "IDeadline",
+                        "func": {
+                          "isPassed": false,
+                          "getDate": {
+                            "class": "SerializableDateTime",
+                            "parameters": [
+                              "2025-12-31T00:00:00+0000"
+                            ]
+                          },
+                          "getType": "national"
+                        }
+                      }
+                    ],
+                    "canShowDeadlines": true
+                  }
+                },
+                "canShowStartDate": true,
+                "isApplyingAnytime": false,
+                "getDeadline": {
+                  "class": "IDeadline",
+                  "func": {
+                    "isPassed": false,
+                    "getDate": {
+                      "class": "SerializableDateTime",
+                      "parameters": [
+                        "2025-12-09T00:00:00+0000"
+                      ]
+                    },
+                    "getType": "international"
+                  }
+                },
+                "canShowDeadline": true
+              }
+            },
+            {
+              "class": "ITiming",
+              "func": {
+                "getType": "national",
+                "isStartingAnytime": false,
+                "getStartDate": {
+                  "class": "IStartDate",
+                  "func": {
+                    "isPassed": false,
+                    "getDate": {
+                      "class": "SerializableDateTime",
+                      "parameters": [
+                        "2026-03-03T00:00:00+0000"
+                      ]
+                    },
+                    "isApplyingAnytime": false,
+                    "getDeadlines": [
+                      {
+                        "class": "IDeadline",
+                        "func": {
+                          "isPassed": false,
+                          "getDate": {
+                            "class": "SerializableDateTime",
+                            "parameters": [
+                              "2025-12-09T00:00:00+0000"
+                            ]
+                          },
+                          "getType": "international"
+                        }
+                      },
+                      {
+                        "class": "IDeadline",
+                        "func": {
+                          "isPassed": false,
+                          "getDate": {
+                            "class": "SerializableDateTime",
+                            "parameters": [
+                              "2025-12-31T00:00:00+0000"
+                            ]
+                          },
+                          "getType": "national"
+                        }
+                      }
+                    ],
+                    "canShowDeadlines": true
+                  }
+                },
+                "canShowStartDate": true,
+                "isApplyingAnytime": false,
+                "getDeadline": {
+                  "class": "IDeadline",
+                  "func": {
+                    "isPassed": false,
+                    "getDate": {
+                      "class": "SerializableDateTime",
+                      "parameters": [
+                        "2025-12-31T00:00:00+0000"
+                      ]
+                    },
+                    "getType": "national"
+                  }
+                },
+                "canShowDeadline": true
+              }
+            },
+            {
+              "class": "ITiming",
+              "func": {
+                "getType": "international",
+                "isStartingAnytime": false,
+                "getStartDate": {
+                  "class": "IStartDate",
+                  "func": {
+                    "isPassed": false,
+                    "getDate": {
+                      "class": "SerializableDateTime",
+                      "parameters": [
+                        "2026-07-28T00:00:00+0000"
+                      ]
+                    },
+                    "isApplyingAnytime": false,
+                    "getDeadlines": [
+                      {
+                        "class": "IDeadline",
+                        "func": {
+                          "isPassed": false,
+                          "getDate": {
+                            "class": "SerializableDateTime",
+                            "parameters": [
+                              "2026-05-05T00:00:00+0000"
+                            ]
+                          },
+                          "getType": "international"
+                        }
+                      },
+                      {
+                        "class": "IDeadline",
+                        "func": {
+                          "isPassed": false,
+                          "getDate": {
+                            "class": "SerializableDateTime",
+                            "parameters": [
+                              "2026-05-31T00:00:00+0000"
+                            ]
+                          },
+                          "getType": "national"
+                        }
+                      }
+                    ],
+                    "canShowDeadlines": true
+                  }
+                },
+                "canShowStartDate": true,
+                "isApplyingAnytime": false,
+                "getDeadline": {
+                  "class": "IDeadline",
+                  "func": {
+                    "isPassed": false,
+                    "getDate": {
+                      "class": "SerializableDateTime",
+                      "parameters": [
+                        "2026-05-05T00:00:00+0000"
+                      ]
+                    },
+                    "getType": "international"
+                  }
+                },
+                "canShowDeadline": true
+              }
+            },
+            {
+              "class": "ITiming",
+              "func": {
+                "getType": "national",
+                "isStartingAnytime": false,
+                "getStartDate": {
+                  "class": "IStartDate",
+                  "func": {
+                    "isPassed": false,
+                    "getDate": {
+                      "class": "SerializableDateTime",
+                      "parameters": [
+                        "2026-07-28T00:00:00+0000"
+                      ]
+                    },
+                    "isApplyingAnytime": false,
+                    "getDeadlines": [
+                      {
+                        "class": "IDeadline",
+                        "func": {
+                          "isPassed": false,
+                          "getDate": {
+                            "class": "SerializableDateTime",
+                            "parameters": [
+                              "2026-05-05T00:00:00+0000"
+                            ]
+                          },
+                          "getType": "international"
+                        }
+                      },
+                      {
+                        "class": "IDeadline",
+                        "func": {
+                          "isPassed": false,
+                          "getDate": {
+                            "class": "SerializableDateTime",
+                            "parameters": [
+                              "2026-05-31T00:00:00+0000"
+                            ]
+                          },
+                          "getType": "national"
+                        }
+                      }
+                    ],
+                    "canShowDeadlines": true
+                  }
+                },
+                "canShowStartDate": true,
+                "isApplyingAnytime": false,
+                "getDeadline": {
+                  "class": "IDeadline",
+                  "func": {
+                    "isPassed": false,
+                    "getDate": {
+                      "class": "SerializableDateTime",
+                      "parameters": [
+                        "2026-05-31T00:00:00+0000"
+                      ]
+                    },
+                    "getType": "national"
+                  }
+                },
+                "canShowDeadline": true
+              }
+            }
+          ],
+          "canShowTimings": true,
+          "getReferralLink": {
+            "class": "ITrackedLink",
+            "func": {
+              "getTracking": {
+                "class": "ITracking",
+                "func": {
+                  "getClickTrackingData": {
+                    "class": "IClickTrackingData",
+                    "func": {
+                      "getCategory": "Study",
+                      "getAction": "Premium Click",
+                      "getLabel": "421230"
+                    }
+                  },
+                  "canShowClickTrackingData": true,
+                  "getAction": "clic",
+                  "getType": "link",
+                  "getId": 2294723,
+                  "getDescription": "https://coursefinder.uow.edu.au/information/index.html?course=master-computing-data-analytics",
+                  "getLabel": "revenue",
+                  "getExtra": "{\"pt\":\"p\"}"
+                }
+              },
+              "getUrl": "track/click/?target=2294723",
+              "getDescription": null,
+              "canShowDescription": false
+            }
+          },
+          "canShowReferralLink": true,
+          "isFullyOnline": false,
+          "isOnline": false,
+          "isOnCampus": true,
+          "isBlended": false,
+          "isFullTime": true,
+          "isPartTime": true,
+          "getLocationText": "Wollongong, New South Wales, Australia",
+          "getCountryIsoCode": "AU",
+          "getLivingCost": {
+            "class": "ILivingCost",
+            "func": {
+              "getMin": 1600,
+              "getMax": 2200,
+              "getCurrency": "AUD"
+            }
+          },
+          "getGPA": null,
+          "getWorkExperienceYears": null,
+          "getEnglishRequirements": {
+            "class": "IEnglishRequirements",
+            "func": {
+              "getIELTS": null,
+              "canShowIELTS": false,
+              "getTOEFLPaper": null,
+              "canShowTOEFLPaper": false,
+              "getTOEFLInternet": 86,
+              "canShowTOEFLInternet": true,
+              "getPTE": 62,
+              "canShowPTE": true,
+              "getDuolingo": null,
+              "canShowDuolingo": false,
+              "getCambridgeEnglish": null,
+              "canShowCambridgeEnglish": false,
+              "getOte": null,
+              "canShowOte": false
+            }
+          },
+          "getDisciplineIds": [421],
+          "getEcts": null,
+          "getCampaignType": 1,
+          "getLastUpdated": {
+            "class": "SerializableDateTime",
+            "parameters": [
+              "2024-12-17T00:00:00+0000"
+            ]
+          },
+          "getReviewRating": {
+            "class": "IReviewRatingDomain",
+            "func": {
+              "hasEnoughQuantity": true,
+              "getAverage": 8.1143,
+              "getQuantity": 35,
+              "getAverageStarRating": 4.1
+            }
+          }
+        }
+      },
+      "is_premium": true
+    }
+  ],
+  "hitsTotal": 1678,
+  "hitsTotalRelation": "exactly",
+  "facets": [],
+  "suggestions": [],
+  "request_id": "8e460043-c8ce-4bc9-8bf4-f07aa86c516a"
+}

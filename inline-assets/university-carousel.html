@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>University Carousel</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, sans-serif; background: white; }
+    .carousel { position: relative; width: 100%; padding: 20px 0; }
+    .scroll { overflow-x: auto; overflow-y: hidden; scrollbar-width: none; scroll-behavior: smooth; }
+    .scroll::-webkit-scrollbar { display: none; }
+    .content { display: flex; gap: 16px; padding: 0 20px; }
+    .card { min-width: 220px; max-width: 220px; }
+    .card img { width: 100%; aspect-ratio: 1; border-radius: 16px; object-fit: cover; border: 1px solid rgba(0,0,0,0.05); }
+    .card-body { margin-top: 12px; }
+    .title { font-size: 16px; font-weight: 500; }
+    .meta { font-size: 12px; margin-top: 4px; color: rgba(0,0,0,0.6); }
+    .desc { font-size: 14px; margin-top: 8px; color: rgba(0,0,0,0.8); }
+    .btn { margin-top: 20px; }
+    .btn button { background: #2563eb; color: white; border: none; padding: 8px 16px; border-radius: 20px; font-size: 14px; cursor: pointer; }
+    .nav { position: absolute; top: 50%; transform: translateY(-50%); z-index: 10; width: 32px; height: 32px; border-radius: 50%; background: white; border: 1px solid rgba(0,0,0,0.05); box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); cursor: pointer; display: flex; align-items: center; justify-center; }
+    .nav.prev { left: 8px; }
+    .nav.next { right: 8px; }
+  </style>
+</head>
+<body>
+  <div id="university-carousel-root">
+    <div class="carousel">
+      <div class="scroll" id="carousel">
+        <div class="content" id="carousel-content">
+          <!-- Dynamic content will be loaded here -->
+        </div>
+      </div>
+      <button class="nav prev" onclick="scroll(-1)">‹</button>
+      <button class="nav next" onclick="scroll(1)">›</button>
+    </div>
+  </div>
+  <script>
+    // Function to render programmes data - call this with your fetchUniversityProgrammes response
+    function renderProgrammes(programmesData) {
+      try {
+        const programmes = programmesData.programmes ? programmesData.programmes.slice(0, 5) : programmesData.slice(0, 5);
+
+        const content = document.getElementById('carousel-content');
+        content.innerHTML = programmes.map(programme => {
+          const card = programme.card.func;
+          const title = card.getTitle;
+          const summary = card.getSummary;
+          const university = card.getUniversityLink.func.getDescription;
+          const rating = card.getReviewRating?.func?.getAverageStarRating || 0;
+          const logo = card.getLogo?.func?.getSource;
+          const cover = card.getCover?.func?.getSource;
+
+          // Use cover if available, otherwise logo, otherwise default image
+          const imageUrl = cover || logo || 'https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?q=80&w=220&auto=format&fit=crop';
+
+          return `
+            <div class="card">
+              <img src="${imageUrl}" alt="${title}" onerror="this.src='https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?q=80&w=220&auto=format&fit=crop'">
+              <div class="card-body">
+                <div class="title">${title}</div>
+                <div class="meta">⭐ ${rating.toFixed(1)} · ${university}</div>
+                <div class="desc">${summary.length > 80 ? summary.substring(0, 80) + '...' : summary}</div>
+                <div class="btn"><button>Learn more</button></div>
+              </div>
+            </div>
+          `;
+        }).join('');
+      } catch (error) {
+        console.error('Error rendering programmes:', error);
+        showLoadingState();
+      }
+    }
+
+    // Function to show loading state
+    function showLoadingState() {
+      document.getElementById('carousel-content').innerHTML = `
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?q=80&w=220&auto=format&fit=crop" alt="Loading">
+          <div class="card-body">
+            <div class="title">Loading programmes...</div>
+            <div class="meta">⭐ 0.0 · Please wait</div>
+            <div class="desc">Loading university programmes data...</div>
+            <div class="btn"><button>Learn more</button></div>
+          </div>
+        </div>
+      `;
+    }
+    
+    function scroll(dir) {
+      document.getElementById('carousel').scrollBy({ left: 236 * dir, behavior: 'smooth' });
+    }
+    
+    // Show loading state initially
+    document.addEventListener('DOMContentLoaded', showLoadingState);
+
+    // Expose renderProgrammes function globally so it can be called from your fetchUniversityProgrammes
+    window.renderUniversityCarousel = renderProgrammes;
+  </script>
+</body>
+</html>

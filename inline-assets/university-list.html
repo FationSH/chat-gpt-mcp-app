@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>University Programmes List</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+      -webkit-font-smoothing: antialiased;
+      background: white;
+    }
+
+    .container {
+      width: 100%;
+      color: black;
+      padding: 0 16px 8px;
+      border: 1px solid rgba(0, 0, 0, 0.1);
+      border-radius: 24px;
+      overflow: hidden;
+      background: white;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+      padding: 16px 0;
+    }
+
+    .icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 12px;
+      background: linear-gradient(to bottom right, #2563eb, #9333ea);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+    }
+
+    .header-text h1 {
+      font-size: 20px;
+      font-weight: 500;
+      margin-bottom: 4px;
+    }
+
+    .header-text p {
+      font-size: 14px;
+      color: rgba(0, 0, 0, 0.6);
+    }
+
+    .save-btn {
+      margin-left: auto;
+      background: #2563eb;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 20px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+    
+    .programme-list {
+      font-size: 14px;
+    }
+    
+    .programme-item {
+      padding: 0 12px;
+      margin: 0 -8px;
+      border-radius: 16px;
+    }
+    
+    .programme-item:hover {
+      background: rgba(0, 0, 0, 0.05);
+    }
+    
+    .programme-content {
+      display: flex;
+      width: 100%;
+      align-items: center;
+      gap: 8px;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+      padding: 12px 0;
+    }
+    
+    .programme-item:last-child .programme-content {
+      border-bottom: none;
+    }
+    
+    .programme-main {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex: 1;
+      min-width: 0;
+    }
+    
+    .programme-thumb {
+      width: 44px;
+      height: 44px;
+      border-radius: 8px;
+      object-fit: cover;
+      border: 1px solid rgba(0, 0, 0, 0.05);
+    }
+    
+    .programme-rank {
+      width: 12px;
+      text-align: right;
+      font-size: 14px;
+      color: rgba(0, 0, 0, 0.4);
+    }
+    
+    .programme-info {
+      min-width: 0;
+      flex: 1;
+    }
+    
+    .programme-name {
+      font-weight: 500;
+      font-size: 14px;
+      margin-bottom: 4px;
+    }
+    
+    .rating {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      color: rgba(0, 0, 0, 0.7);
+      font-size: 14px;
+    }
+    
+    .star {
+      width: 12px;
+      height: 12px;
+      color: black;
+    }
+    
+    .university {
+      color: rgba(0, 0, 0, 0.6);
+      font-size: 14px;
+      text-align: right;
+      white-space: nowrap;
+      flex: auto;
+    }
+    
+    .add-btn {
+      width: 20px;
+      height: 20px;
+      color: rgba(0, 0, 0, 0.6);
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div id="university-list-root">
+    <div class="container">
+      <div class="header">
+        <div class="icon">���</div>
+        <div class="header-text">
+          <h1>Top University Programmes</h1>
+          <p>A ranking of the best academic programmes worldwide</p>
+        </div>
+        <button class="save-btn">Save List</button>
+      </div>
+      
+      <div class="programme-list" id="programme-list">
+        <!-- Dynamic content will be loaded here -->
+      </div>
+    </div>
+  </div>
+  
+  <script>
+    // Function to render programmes data - call this with your fetchUniversityProgrammes response
+    function renderProgrammes(programmesData) {
+      try {
+        const programmes = programmesData.programmes ? programmesData.programmes.slice(0, 5) : programmesData.slice(0, 5);
+        
+        const container = document.getElementById('programme-list');
+        container.innerHTML = programmes.map((programme, index) => {
+          const card = programme.card.func;
+          const title = card.getTitle;
+          const summary = card.getSummary;
+          const university = card.getUniversityLink.func.getDescription;
+          const rating = card.getReviewRating?.func?.getAverageStarRating || 0;
+          const logo = card.getLogo?.func?.getSource;
+          const cover = card.getCover?.func?.getSource;
+          
+          // Use cover if available, otherwise logo, otherwise default image
+          const imageUrl = cover || logo || 'https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?q=80&w=100&auto=format&fit=crop';
+          
+          return `
+            <div class="programme-item">
+              <div class="programme-content">
+                <div class="programme-main">
+                  <img src="${imageUrl}" alt="${title}" class="programme-thumb" onerror="this.src='https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?q=80&w=100&auto=format&fit=crop'">
+                  <div class="programme-rank">${index + 1}</div>
+                  <div class="programme-info">
+                    <div class="programme-name">${title}</div>
+                    <div class="rating">
+                      <svg class="star" fill="currentColor" viewBox="0 0 20 20">
+                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                      </svg>
+                      <span>${rating.toFixed(1)}</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="university">${university}</div>
+                <svg class="add-btn" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <circle cx="12" cy="12" r="10"/>
+                  <path d="M12 8v8m-4-4h8"/>
+                </svg>
+              </div>
+            </div>
+          `;
+        }).join('');
+      } catch (error) {
+        console.error('Error rendering programmes:', error);
+        showLoadingState();
+      }
+    }
+
+    // Function to show loading state
+    function showLoadingState() {
+      document.getElementById('programme-list').innerHTML = `
+        <div class="programme-item">
+          <div class="programme-content">
+            <div class="programme-main">
+              <img src="https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?q=80&w=100&auto=format&fit=crop" alt="Loading" class="programme-thumb">
+              <div class="programme-rank">1</div>
+              <div class="programme-info">
+                <div class="programme-name">Loading programmes...</div>
+                <div class="rating">
+                  <svg class="star" fill="currentColor" viewBox="0 0 20 20">
+                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                  </svg>
+                  <span>0.0</span>
+                </div>
+              </div>
+            </div>
+            <div class="university">Please wait</div>
+            <svg class="add-btn" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M12 8v8m-4-4h8"/>
+            </svg>
+          </div>
+        </div>
+      `;
+    }
+    
+    // Show loading state initially
+    document.addEventListener('DOMContentLoaded', showLoadingState);
+
+    // Expose renderProgrammes function globally so it can be called from your fetchUniversityProgrammes
+    window.renderUniversityList = renderProgrammes;
+  </script>
