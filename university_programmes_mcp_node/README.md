@@ -21,7 +21,15 @@ If you prefer npm or yarn, adjust the command accordingly.
 pnpm start
 ```
 
-The script bootstraps the server over stdio, which makes it compatible with the MCP Inspector as well as ChatGPT connectors. Once running you can list the tools and invoke any of the university programme experiences.
+The script starts an HTTP MCP server with Server-Sent Events (SSE), compatible with the MCP Inspector and ChatGPT connectors.
+
+Default endpoints:
+
+- `GET /sse` (preferred SSE stream endpoint)
+- `POST /messages?sessionId=...` (preferred message endpoint)
+- `GET /mcp` and `POST /mcp/messages?sessionId=...` (backward-compatible aliases)
+
+Once running you can list the tools and invoke any of the university programme experiences.
 
 Each tool responds with:
 

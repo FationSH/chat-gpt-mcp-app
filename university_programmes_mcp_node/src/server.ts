@@ -464,16 +464,10 @@ function createUniversityServer(): Server {
       contents: [
         {
           uri: widget.templateUri,
-          mimeType: "text",
-          text: `Loading Programmes for ${widget.responseText}`,
+          mimeType: "text/html+skybridge",
+          text: widget.html,
           _meta: widgetMeta(widget)
         }
-        // {
-        //   uri: widget.templateUri,
-        //   mimeType: "text/html+skybridge",
-        //   text: widget.html,
-        //   _meta: widgetMeta(widget)
-        // }
       ]
     };
   });
@@ -510,12 +504,19 @@ function createUniversityServer(): Server {
       return {
         content: [
           {
-            uri: widget.templateUri,
-            mimeType: "text/html+skybridge",
-            text: updatedHtml,
-            _meta: widgetMeta(widget)
+            type: "text",
+            text: widget.responseText
+          },
+          {
+            type: "resource",
+            resource: {
+              uri: widget.templateUri,
+              mimeType: "text/html+skybridge",
+              text: updatedHtml,
+            }
           }
-        ]
+        ],
+        _meta: widgetMeta(widget)
       };
     } catch (error) {
       return {
@@ -540,13 +541,16 @@ type SessionRecord = {
 
 const sessions = new Map<string, SessionRecord>();
 
-const ssePath = "/mcp";
-const postPath = "/mcp/messages";
+// Support both legacy (/sse, /messages) and current (/mcp, /mcp/messages) paths.
+const primarySsePath = "/sse";
+const primaryPostPath = "/messages";
+const ssePaths = new Set([primarySsePath, "/mcp"]);
+const postPaths = new Set([primaryPostPath, "/mcp/messages", "/sse/messages"]);
 
 async function handleSseRequest(res: ServerResponse) {
   res.setHeader("Access-Control-Allow-Origin", "*");
   const server = createUniversityServer();
-  const transport = new SSEServerTransport(postPath, res);
+  const transport = new SSEServerTransport(primaryPostPath, res);
   const sessionId = transport.sessionId;
 
   sessions.set(sessionId, { server, transport });
@@ -613,7 +617,7 @@ const httpServer = createServer(async (req: IncomingMessage, res: ServerResponse
 
   const url = new URL(req.url, `http://${req.headers.host ?? "localhost"}`);
 
-  if (req.method === "OPTIONS" && (url.pathname === ssePath || url.pathname === postPath)) {
+  if (req.method === "OPTIONS" && (ssePaths.has(url.pathname) || postPaths.has(url.pathname))) {
     res.writeHead(204, {
       "Access-Control-Allow-Origin": "*",
       "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
@@ -623,12 +627,12 @@ const httpServer = createServer(async (req: IncomingMessage, res: ServerResponse
     return;
   }
 
-  if (req.method === "GET" && url.pathname === ssePath) {
+  if (req.method === "GET" && ssePaths.has(url.pathname)) {
     await handleSseRequest(res);
     return;
   }
 
-  if (req.method === "POST" && url.pathname === postPath) {
+  if (req.method === "POST" && postPaths.has(url.pathname)) {
     await handlePostMessage(req, res, url);
     return;
   }
@@ -643,6 +647,8 @@ httpServer.on("clientError", (err: Error, socket) => {
 
 httpServer.listen(port, () => {
   console.log(`University Programmes MCP server listening on http://localhost:${port}`);
-  console.log(`  SSE stream: GET http://localhost:${port}${ssePath}`);
-  console.log(`  Message post endpoint: POST http://localhost:${port}${postPath}?sessionId=...`);
+  console.log(`  SSE stream (preferred): GET http://localhost:${port}${primarySsePath}`);
+  console.log(`  Message post endpoint (preferred): POST http://localhost:${port}${primaryPostPath}?sessionId=...`);
+  console.log(`  Backward-compatible SSE: GET http://localhost:${port}/mcp`);
+  console.log(`  Backward-compatible message endpoint: POST http://localhost:${port}/mcp/messages?sessionId=...`);
 });
